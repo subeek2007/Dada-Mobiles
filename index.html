@@ -1,0 +1,1780 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="DADA Mobiles & Laptop – Your trusted mobile and laptop sales, service, and repair center in Mullukurichi, Rasipuram. Doorstep service available." />
+  <meta name="keywords" content="mobile repair Mullukurichi, laptop service Rasipuram, mobile sales, screen replacement, DADA Mobiles" />
+  <title>DADA Mobiles & Laptop | Sales · Service · Repairs · Accessories</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ===================== RESET & BASE ===================== */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --orange:      #F28C28;
+      --orange-dark: #D97A1C;
+      --orange-glow: rgba(242,140,40,0.18);
+      --black:       #111111;
+      --dark:        #1A1A1A;
+      --card-bg:     #1E1E1E;
+      --white:       #FFFFFF;
+      --muted:       #9A9A9A;
+      --border:      rgba(255,255,255,0.08);
+
+      --font-display: 'Space Grotesk', sans-serif;
+      --font-body:    'Plus Jakarta Sans', sans-serif;
+
+      --radius-sm:  8px;
+      --radius-md:  14px;
+      --radius-lg:  22px;
+      --radius-xl:  32px;
+
+      --shadow-card: 0 4px 24px rgba(0,0,0,0.35);
+      --shadow-btn:  0 6px 20px rgba(242,140,40,0.4);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--font-body);
+      background: var(--black);
+      color: var(--white);
+      overflow-x: hidden;
+      line-height: 1.65;
+    }
+
+    img { max-width: 100%; display: block; }
+    a { text-decoration: none; color: inherit; }
+
+    .container {
+      width: 100%;
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* ===================== NAVBAR ===================== */
+    .nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 1000;
+      background: rgba(17,17,17,0.9);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border);
+      transition: box-shadow 0.3s;
+    }
+    .nav.scrolled { box-shadow: 0 4px 30px rgba(0,0,0,0.5); }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 20px;
+      max-width: 1160px;
+      margin: 0 auto;
+      height: 68px;
+    }
+
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .nav-logo-icon {
+      width: 40px; height: 40px;
+      background: var(--orange);
+      border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 20px;
+    }
+    .nav-logo-text {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1.05rem;
+      line-height: 1.2;
+    }
+    .nav-logo-text span { color: var(--orange); }
+    .nav-logo-sub { font-size: 0.68rem; color: var(--muted); font-weight: 400; letter-spacing: 0.04em; }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      list-style: none;
+    }
+    .nav-links a {
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: rgba(255,255,255,0.75);
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--orange); }
+
+    .nav-cta {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 10px 20px;
+      border-radius: var(--radius-md);
+      font-family: var(--font-body);
+      font-size: 0.875rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: none;
+      transition: all 0.25s ease;
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: var(--orange);
+      color: var(--black);
+      box-shadow: var(--shadow-btn);
+    }
+    .btn-primary:hover {
+      background: var(--orange-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 28px rgba(242,140,40,0.5);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--white);
+      border: 1.5px solid rgba(255,255,255,0.25);
+    }
+    .btn-outline:hover {
+      border-color: var(--orange);
+      color: var(--orange);
+      transform: translateY(-2px);
+    }
+
+    .btn-wa {
+      background: #25D366;
+      color: #fff;
+      box-shadow: 0 6px 18px rgba(37,211,102,0.35);
+    }
+    .btn-wa:hover {
+      background: #1ebe5c;
+      transform: translateY(-2px);
+    }
+
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      padding: 6px;
+      background: none;
+      border: none;
+    }
+    .hamburger span {
+      display: block;
+      width: 24px; height: 2px;
+      background: var(--white);
+      border-radius: 2px;
+      transition: all 0.3s;
+    }
+    .hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .hamburger.open span:nth-child(2) { opacity: 0; }
+    .hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    /* Mobile menu */
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      top: 68px; left: 0; right: 0;
+      background: var(--dark);
+      border-bottom: 1px solid var(--border);
+      z-index: 999;
+      padding: 20px;
+      flex-direction: column;
+      gap: 14px;
+      transform: translateY(-10px);
+      opacity: 0;
+      transition: all 0.3s;
+    }
+    .mobile-menu.open {
+      display: flex;
+      transform: translateY(0);
+      opacity: 1;
+    }
+    .mobile-menu a {
+      font-weight: 500;
+      color: rgba(255,255,255,0.8);
+      padding: 10px 0;
+      border-bottom: 1px solid var(--border);
+      transition: color 0.2s;
+    }
+    .mobile-menu a:hover { color: var(--orange); }
+    .mobile-menu .mobile-btns {
+      display: flex; gap: 10px; padding-top: 6px;
+    }
+    .mobile-btns .btn { flex: 1; justify-content: center; }
+
+    /* ===================== HERO ===================== */
+    .hero {
+      min-height: 100vh;
+      background: var(--black);
+      display: flex;
+      align-items: center;
+      padding-top: 68px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+    .hero-orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(80px);
+    }
+    .orb-1 {
+      width: 560px; height: 560px;
+      background: radial-gradient(circle, rgba(242,140,40,0.22) 0%, transparent 70%);
+      top: -120px; right: -100px;
+    }
+    .orb-2 {
+      width: 380px; height: 380px;
+      background: radial-gradient(circle, rgba(242,140,40,0.1) 0%, transparent 70%);
+      bottom: -80px; left: -60px;
+    }
+
+    /* Grid lines */
+    .hero-grid {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px);
+      background-size: 60px 60px;
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 60px;
+      padding: 80px 20px;
+      max-width: 1160px;
+      margin: 0 auto;
+      width: 100%;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      background: var(--orange-glow);
+      border: 1px solid rgba(242,140,40,0.3);
+      border-radius: 100px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--orange);
+      letter-spacing: 0.04em;
+      margin-bottom: 22px;
+      width: fit-content;
+      animation: fadeSlideUp 0.6s ease both;
+    }
+    .hero-badge svg { flex-shrink: 0; }
+
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(2.4rem, 5vw, 3.6rem);
+      font-weight: 800;
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      margin-bottom: 14px;
+      animation: fadeSlideUp 0.7s 0.1s ease both;
+    }
+    .hero-title .accent { color: var(--orange); }
+
+    .hero-sub {
+      font-size: 1.08rem;
+      color: rgba(255,255,255,0.7);
+      font-weight: 500;
+      margin-bottom: 12px;
+      animation: fadeSlideUp 0.7s 0.15s ease both;
+    }
+
+    .hero-desc {
+      font-size: 0.95rem;
+      color: var(--muted);
+      max-width: 460px;
+      margin-bottom: 32px;
+      animation: fadeSlideUp 0.7s 0.2s ease both;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 38px;
+      animation: fadeSlideUp 0.7s 0.25s ease both;
+    }
+    .hero-buttons .btn { font-size: 0.95rem; padding: 12px 24px; }
+
+    .hero-stats {
+      display: flex;
+      gap: 28px;
+      flex-wrap: wrap;
+      animation: fadeSlideUp 0.7s 0.3s ease both;
+    }
+    .hero-stat {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .stat-icon {
+      width: 40px; height: 40px;
+      background: var(--orange-glow);
+      border: 1px solid rgba(242,140,40,0.2);
+      border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 18px;
+    }
+    .stat-text .stat-val {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--white);
+    }
+    .stat-text .stat-label {
+      font-size: 0.72rem;
+      color: var(--muted);
+    }
+
+    /* Hero illustration */
+    .hero-visual {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      animation: fadeSlideUp 0.8s 0.2s ease both;
+    }
+
+    .device-showcase {
+      position: relative;
+      width: 320px; height: 380px;
+    }
+
+    .phone-card {
+      position: absolute;
+      width: 140px;
+      background: var(--card-bg);
+      border: 1.5px solid rgba(242,140,40,0.25);
+      border-radius: 24px;
+      padding: 18px 14px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+      text-align: center;
+    }
+    .phone-card.left {
+      left: 0; top: 40px;
+      animation: floatA 4s ease-in-out infinite;
+    }
+    .phone-card.right {
+      right: 0; top: 100px;
+      animation: floatB 4s ease-in-out infinite;
+    }
+    .phone-card .device-emoji { font-size: 44px; margin-bottom: 8px; }
+    .phone-card .device-label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--orange);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .phone-card .device-sub {
+      font-size: 0.65rem;
+      color: var(--muted);
+      margin-top: 3px;
+    }
+
+    .center-badge {
+      position: absolute;
+      left: 50%; top: 50%;
+      transform: translate(-50%, -50%);
+      width: 90px; height: 90px;
+      background: var(--orange);
+      border-radius: 50%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 0 14px rgba(242,140,40,0.12), 0 0 0 28px rgba(242,140,40,0.06);
+      z-index: 2;
+    }
+    .center-badge .emoji { font-size: 32px; }
+    .center-badge .c-label { font-size: 0.55rem; font-weight: 700; color: var(--black); letter-spacing: 0.04em; margin-top: 2px; }
+
+    .stars-float {
+      position: absolute;
+      bottom: 20px; left: 50%;
+      transform: translateX(-50%);
+      background: var(--card-bg);
+      border: 1px solid rgba(242,140,40,0.2);
+      border-radius: 100px;
+      padding: 8px 18px;
+      display: flex; align-items: center; gap: 6px;
+      white-space: nowrap;
+      font-size: 0.78rem;
+      font-weight: 600;
+    }
+    .stars-float .stars { color: #FFB800; letter-spacing: 1px; }
+
+    /* ===================== SECTION COMMONS ===================== */
+    section { padding: 90px 0; }
+
+    .section-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--orange);
+      margin-bottom: 12px;
+    }
+    .section-tag::before {
+      content: '';
+      display: block;
+      width: 18px; height: 2px;
+      background: var(--orange);
+      border-radius: 2px;
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.8rem, 4vw, 2.6rem);
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      margin-bottom: 14px;
+    }
+    .section-title .accent { color: var(--orange); }
+
+    .section-desc {
+      font-size: 0.97rem;
+      color: var(--muted);
+      max-width: 560px;
+      line-height: 1.75;
+    }
+
+    .section-header { margin-bottom: 52px; }
+    .section-header.center { text-align: center; }
+    .section-header.center .section-tag { justify-content: center; }
+    .section-header.center .section-desc { margin: 0 auto; }
+
+    /* ===================== ABOUT ===================== */
+    .about {
+      background: var(--dark);
+    }
+
+    .about-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 70px;
+      align-items: center;
+    }
+
+    .about-visual {
+      position: relative;
+    }
+
+    .about-card-main {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 36px;
+      box-shadow: var(--shadow-card);
+    }
+    .about-card-main .big-stat {
+      font-family: var(--font-display);
+      font-size: 3rem;
+      font-weight: 800;
+      color: var(--orange);
+      line-height: 1;
+    }
+    .about-card-main .big-label {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+    .about-divider {
+      width: 40px; height: 3px;
+      background: var(--orange);
+      border-radius: 2px;
+      margin: 18px 0;
+    }
+    .about-card-main p {
+      font-size: 0.9rem;
+      color: rgba(255,255,255,0.7);
+      line-height: 1.7;
+    }
+
+    .about-pill {
+      position: absolute;
+      background: var(--card-bg);
+      border: 1px solid rgba(242,140,40,0.25);
+      border-radius: 100px;
+      padding: 10px 18px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      display: flex; align-items: center; gap: 8px;
+      box-shadow: var(--shadow-card);
+      white-space: nowrap;
+    }
+    .pill-top { top: -18px; right: -10px; }
+    .pill-bot { bottom: -18px; left: -10px; }
+    .pill-dot {
+      width: 10px; height: 10px;
+      border-radius: 50%;
+      background: #25D366;
+      box-shadow: 0 0 0 4px rgba(37,211,102,0.2);
+    }
+
+    .about-points {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-top: 28px;
+    }
+    .about-point {
+      display: flex; align-items: flex-start; gap: 14px;
+      padding: 16px;
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      transition: border-color 0.25s;
+    }
+    .about-point:hover { border-color: rgba(242,140,40,0.3); }
+    .about-point-icon {
+      width: 40px; height: 40px; flex-shrink: 0;
+      background: var(--orange-glow);
+      border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 18px;
+    }
+    .about-point-text h4 {
+      font-size: 0.9rem; font-weight: 700; margin-bottom: 2px;
+    }
+    .about-point-text p {
+      font-size: 0.8rem; color: var(--muted);
+    }
+
+    /* ===================== SERVICES ===================== */
+    .services {
+      background: var(--black);
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    .service-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 28px 22px;
+      transition: all 0.3s ease;
+      cursor: default;
+      position: relative;
+      overflow: hidden;
+    }
+    .service-card::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(242,140,40,0.06) 0%, transparent 60%);
+      opacity: 0;
+      transition: opacity 0.3s;
+    }
+    .service-card:hover {
+      border-color: rgba(242,140,40,0.35);
+      transform: translateY(-6px);
+      box-shadow: 0 16px 40px rgba(0,0,0,0.4);
+    }
+    .service-card:hover::before { opacity: 1; }
+
+    .service-icon {
+      width: 52px; height: 52px;
+      background: var(--orange-glow);
+      border: 1px solid rgba(242,140,40,0.2);
+      border-radius: var(--radius-md);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 24px;
+      margin-bottom: 18px;
+      transition: all 0.3s;
+    }
+    .service-card:hover .service-icon {
+      background: var(--orange);
+      border-color: var(--orange);
+    }
+
+    .service-card h3 {
+      font-family: var(--font-display);
+      font-size: 0.95rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    .service-card p {
+      font-size: 0.82rem;
+      color: var(--muted);
+      line-height: 1.65;
+    }
+
+    /* ===================== BRANDS ===================== */
+    .brands {
+      background: var(--dark);
+    }
+
+    .brands-track {
+      overflow: hidden;
+      position: relative;
+      margin-top: 8px;
+    }
+    .brands-track::before,
+    .brands-track::after {
+      content: '';
+      position: absolute;
+      top: 0; bottom: 0;
+      width: 80px;
+      z-index: 2;
+    }
+    .brands-track::before {
+      left: 0;
+      background: linear-gradient(to right, var(--dark), transparent);
+    }
+    .brands-track::after {
+      right: 0;
+      background: linear-gradient(to left, var(--dark), transparent);
+    }
+
+    .brands-scroll {
+      display: flex;
+      gap: 16px;
+      animation: scrollBrands 22s linear infinite;
+      width: max-content;
+    }
+    .brands-scroll:hover { animation-play-state: paused; }
+
+    .brand-card {
+      flex-shrink: 0;
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 18px 28px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      transition: all 0.25s;
+      min-width: 150px;
+    }
+    .brand-card:hover {
+      border-color: var(--orange);
+      transform: translateY(-3px);
+    }
+    .brand-card .b-emoji { font-size: 26px; }
+    .brand-card .b-name {
+      font-family: var(--font-display);
+      font-size: 0.9rem;
+      font-weight: 700;
+    }
+
+    /* ===================== WHY CHOOSE ===================== */
+    .why {
+      background: var(--black);
+    }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    .why-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 26px 22px;
+      transition: all 0.3s;
+    }
+    .why-card:hover {
+      border-color: rgba(242,140,40,0.3);
+      transform: translateY(-5px);
+      box-shadow: 0 12px 32px rgba(0,0,0,0.35);
+    }
+
+    .why-check {
+      width: 44px; height: 44px;
+      background: var(--orange-glow);
+      border: 1.5px solid rgba(242,140,40,0.25);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      margin-bottom: 16px;
+      font-size: 18px;
+      color: var(--orange);
+      font-weight: 900;
+      transition: all 0.3s;
+    }
+    .why-card:hover .why-check {
+      background: var(--orange);
+      color: var(--black);
+    }
+
+    .why-card h4 {
+      font-size: 0.92rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .why-card p { font-size: 0.8rem; color: var(--muted); line-height: 1.6; }
+
+    /* ===================== REVIEW ===================== */
+    .review {
+      background: linear-gradient(135deg, #1A1A1A 0%, #111111 100%);
+      position: relative;
+      overflow: hidden;
+    }
+    .review::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at center, rgba(242,140,40,0.1) 0%, transparent 70%);
+    }
+
+    .review-inner {
+      position: relative;
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    .review-quote-mark {
+      font-size: 6rem;
+      font-family: serif;
+      color: var(--orange);
+      opacity: 0.25;
+      line-height: 0.7;
+      margin-bottom: 20px;
+    }
+    .review-stars {
+      color: #FFB800;
+      font-size: 1.8rem;
+      letter-spacing: 4px;
+      margin-bottom: 24px;
+    }
+    .review-text {
+      font-size: 1.25rem;
+      font-weight: 500;
+      line-height: 1.65;
+      color: rgba(255,255,255,0.9);
+      margin-bottom: 28px;
+      font-style: italic;
+    }
+    .reviewer-info {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+    }
+    .reviewer-avatar {
+      width: 48px; height: 48px;
+      background: var(--orange);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--black);
+    }
+    .reviewer-name { font-weight: 700; font-size: 0.95rem; }
+    .reviewer-loc { font-size: 0.78rem; color: var(--muted); }
+
+    /* ===================== CONTACT ===================== */
+    .contact {
+      background: var(--dark);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 50px;
+      align-items: start;
+    }
+
+    .contact-info {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .contact-block {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      padding: 20px;
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      transition: border-color 0.25s;
+    }
+    .contact-block:hover { border-color: rgba(242,140,40,0.3); }
+
+    .contact-block-icon {
+      width: 44px; height: 44px; flex-shrink: 0;
+      background: var(--orange-glow);
+      border-radius: var(--radius-sm);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 20px;
+    }
+    .contact-block-text h4 {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--orange);
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+    .contact-block-text p {
+      font-size: 0.88rem;
+      color: rgba(255,255,255,0.8);
+      line-height: 1.65;
+    }
+    .contact-block-text a {
+      color: rgba(255,255,255,0.8);
+      transition: color 0.2s;
+    }
+    .contact-block-text a:hover { color: var(--orange); }
+
+    .contact-btns {
+      display: flex; gap: 12px;
+    }
+    .contact-btns .btn { flex: 1; justify-content: center; }
+
+    .map-placeholder {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      aspect-ratio: 4/3;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 14px;
+      text-align: center;
+      color: var(--muted);
+    }
+    .map-placeholder .map-icon { font-size: 48px; }
+    .map-placeholder p { font-size: 0.85rem; max-width: 200px; line-height: 1.5; }
+
+    /* ===================== FAQ ===================== */
+    .faq { background: var(--black); }
+
+    .faq-list {
+      max-width: 780px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .faq-item {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      transition: border-color 0.25s;
+    }
+    .faq-item.open { border-color: rgba(242,140,40,0.35); }
+
+    .faq-q {
+      padding: 20px 24px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+    .faq-q:hover { color: var(--orange); }
+
+    .faq-arrow {
+      width: 28px; height: 28px; flex-shrink: 0;
+      background: var(--orange-glow);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 12px;
+      color: var(--orange);
+      transition: transform 0.3s;
+    }
+    .faq-item.open .faq-arrow { transform: rotate(180deg); }
+
+    .faq-a {
+      padding: 0 24px;
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.35s ease, padding 0.35s ease;
+      font-size: 0.88rem;
+      color: var(--muted);
+      line-height: 1.75;
+    }
+    .faq-item.open .faq-a {
+      max-height: 200px;
+      padding: 0 24px 20px;
+    }
+
+    /* ===================== FOOTER ===================== */
+    .footer {
+      background: #0D0D0D;
+      border-top: 1px solid var(--border);
+    }
+
+    .footer-top {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1.5fr;
+      gap: 48px;
+      padding: 64px 20px 48px;
+      max-width: 1160px;
+      margin: 0 auto;
+    }
+
+    .footer-brand .nav-logo { margin-bottom: 16px; }
+    .footer-brand p {
+      font-size: 0.85rem;
+      color: var(--muted);
+      line-height: 1.7;
+      max-width: 260px;
+      margin-bottom: 22px;
+    }
+
+    .social-icons { display: flex; gap: 10px; }
+    .social-icon {
+      width: 38px; height: 38px;
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 17px;
+      transition: all 0.25s;
+      cursor: pointer;
+    }
+    .social-icon:hover {
+      background: var(--orange);
+      border-color: var(--orange);
+      transform: translateY(-3px);
+    }
+
+    .footer-col h5 {
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--orange);
+      margin-bottom: 18px;
+    }
+    .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .footer-col ul li a {
+      font-size: 0.85rem;
+      color: var(--muted);
+      transition: color 0.2s;
+    }
+    .footer-col ul li a:hover { color: var(--white); }
+
+    .footer-contact-item {
+      display: flex; gap: 10px; align-items: flex-start;
+      font-size: 0.85rem; color: var(--muted);
+      margin-bottom: 12px;
+    }
+    .fci-icon { flex-shrink: 0; font-size: 16px; margin-top: 2px; }
+
+    .footer-bottom {
+      border-top: 1px solid var(--border);
+      padding: 20px;
+      max-width: 1160px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .footer-bottom p {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    .footer-bottom .designer {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    .footer-bottom .designer span { color: var(--orange); font-weight: 600; }
+
+    /* ===================== FLOATING BUTTONS ===================== */
+    .floating-wa {
+      position: fixed;
+      bottom: 24px; right: 24px;
+      z-index: 900;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 10px;
+    }
+
+    .float-btn {
+      width: 54px; height: 54px;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 22px;
+      box-shadow: 0 6px 22px rgba(0,0,0,0.4);
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.25s;
+      border: none;
+    }
+    .float-btn:hover { transform: scale(1.1); }
+
+    .float-call {
+      background: var(--orange);
+      color: var(--black);
+    }
+    .float-whatsapp {
+      background: #25D366;
+      color: var(--white);
+    }
+
+    .float-tooltip {
+      position: absolute;
+      right: 64px;
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 6px 12px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      white-space: nowrap;
+      opacity: 0;
+      transition: opacity 0.2s;
+      pointer-events: none;
+    }
+    .float-btn:hover + .float-tooltip { opacity: 1; }
+
+    /* ===================== ANIMATIONS ===================== */
+    @keyframes fadeSlideUp {
+      from { opacity: 0; transform: translateY(28px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes floatA {
+      0%, 100% { transform: translateY(0); }
+      50%       { transform: translateY(-14px); }
+    }
+    @keyframes floatB {
+      0%, 100% { transform: translateY(0); }
+      50%       { transform: translateY(-10px); }
+    }
+    @keyframes scrollBrands {
+      0%   { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    @keyframes pulse {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(242,140,40,0.4); }
+      50%       { box-shadow: 0 0 0 12px rgba(242,140,40,0); }
+    }
+
+    /* scroll reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ===================== RESPONSIVE ===================== */
+    @media (max-width: 1024px) {
+      .services-grid { grid-template-columns: repeat(2, 1fr); }
+      .why-grid { grid-template-columns: repeat(2, 1fr); }
+      .footer-top { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (max-width: 768px) {
+      .nav-links, .nav-cta { display: none; }
+      .hamburger { display: flex; }
+
+      .hero-inner {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding: 60px 20px;
+        text-align: center;
+      }
+      .hero-desc { margin: 0 auto 32px; }
+      .hero-buttons { justify-content: center; }
+      .hero-stats { justify-content: center; }
+
+      .hero-visual { order: -1; }
+      .device-showcase { width: 260px; height: 300px; }
+      .phone-card { width: 110px; }
+      .phone-card .device-emoji { font-size: 34px; }
+
+      .about-inner { grid-template-columns: 1fr; }
+      .about-visual { margin-bottom: 40px; }
+      .pill-top { right: 0; }
+      .pill-bot { left: 0; }
+
+      .services-grid { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+      .why-grid { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+
+      .contact-grid { grid-template-columns: 1fr; }
+      .map-placeholder { aspect-ratio: 16/9; }
+
+      .footer-top { grid-template-columns: 1fr; gap: 32px; }
+      .footer-bottom { flex-direction: column; text-align: center; }
+
+      section { padding: 60px 0; }
+
+      .floating-wa { bottom: 16px; right: 16px; }
+    }
+
+    @media (max-width: 480px) {
+      .services-grid { grid-template-columns: 1fr; }
+      .why-grid { grid-template-columns: 1fr; }
+      .hero-buttons { flex-direction: column; align-items: center; }
+      .hero-buttons .btn { width: 100%; justify-content: center; }
+      .contact-btns { flex-direction: column; }
+      .device-showcase { width: 220px; height: 260px; }
+    }
+
+    /* ===================== UTILITY ===================== */
+    .highlight-strip {
+      background: linear-gradient(90deg, rgba(242,140,40,0.12), rgba(242,140,40,0.04));
+      border-left: 3px solid var(--orange);
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      padding: 12px 16px;
+      font-size: 0.85rem;
+      color: rgba(255,255,255,0.75);
+      margin-top: 14px;
+    }
+  </style>
+</head>
+<body>
+
+<!-- ======================== NAVBAR ======================== -->
+<nav class="nav" id="navbar">
+  <div class="nav-inner">
+    <a href="#" class="nav-logo">
+      <div class="nav-logo-icon">📱</div>
+      <div>
+        <div class="nav-logo-text">DADA <span>Mobiles</span></div>
+        <div class="nav-logo-sub">Sales · Service · Repairs · Accessories</div>
+      </div>
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#brands">Brands</a></li>
+      <li><a href="#why">Why Us</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+
+    <div class="nav-cta">
+      <a href="tel:+918754735257" class="btn btn-outline">📞 Call Now</a>
+      <a href="https://wa.me/918754735257" target="_blank" class="btn btn-primary">💬 WhatsApp</a>
+    </div>
+
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" onclick="closeMobile()">About Us</a>
+  <a href="#services" onclick="closeMobile()">Services</a>
+  <a href="#brands" onclick="closeMobile()">Brands</a>
+  <a href="#why" onclick="closeMobile()">Why Choose Us</a>
+  <a href="#contact" onclick="closeMobile()">Contact</a>
+  <a href="#faq" onclick="closeMobile()">FAQ</a>
+  <div class="mobile-btns">
+    <a href="tel:+918754735257" class="btn btn-outline">📞 Call</a>
+    <a href="https://wa.me/918754735257" target="_blank" class="btn btn-wa">💬 WhatsApp</a>
+  </div>
+</div>
+
+
+<!-- ======================== HERO ======================== -->
+<section class="hero" id="hero">
+  <div class="hero-bg">
+    <div class="hero-grid"></div>
+    <div class="hero-orb orb-1"></div>
+    <div class="hero-orb orb-2"></div>
+  </div>
+
+  <div class="hero-inner">
+    <!-- Left -->
+    <div class="hero-content">
+      <div class="hero-badge">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="7" cy="7" r="7" fill="#F28C28" opacity="0.3"/><circle cx="7" cy="7" r="4" fill="#F28C28"/></svg>
+        Trusted Local Technology Store
+      </div>
+
+      <h1 class="hero-title">
+        DADA <span class="accent">Mobiles</span><br/>& Laptop
+      </h1>
+
+      <p class="hero-sub">Your Trusted Mobile & Laptop Sales and Repair Center in Mullukurichi</p>
+      <p class="hero-desc">Reliable mobile sales, laptop services, accessories, repairs, and doorstep support — fast service and complete customer satisfaction guaranteed.</p>
+
+      <div class="hero-buttons">
+        <a href="tel:+918754735257" class="btn btn-primary">📞 Call Now</a>
+        <a href="https://wa.me/918754735257" target="_blank" class="btn btn-wa">💬 WhatsApp Us</a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <div class="stat-icon">⭐</div>
+          <div class="stat-text">
+            <div class="stat-val">5.0 / 5.0</div>
+            <div class="stat-label">Google Rating</div>
+          </div>
+        </div>
+        <div class="hero-stat">
+          <div class="stat-icon">🏪</div>
+          <div class="stat-text">
+            <div class="stat-val">Trusted Store</div>
+            <div class="stat-label">Mullukurichi</div>
+          </div>
+        </div>
+        <div class="hero-stat">
+          <div class="stat-icon">🚗</div>
+          <div class="stat-text">
+            <div class="stat-val">Doorstep</div>
+            <div class="stat-label">Service Available</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right illustration -->
+    <div class="hero-visual">
+      <div class="device-showcase">
+        <div class="phone-card left">
+          <div class="device-emoji">📱</div>
+          <div class="device-label">Mobile</div>
+          <div class="device-sub">Sales & Repair</div>
+        </div>
+
+        <div class="center-badge" style="animation:pulse 2.5s infinite;">
+          <div class="emoji">🔧</div>
+          <div class="c-label">EXPERT<br/>SERVICE</div>
+        </div>
+
+        <div class="phone-card right">
+          <div class="device-emoji">💻</div>
+          <div class="device-label">Laptop</div>
+          <div class="device-sub">Service & Repair</div>
+        </div>
+
+        <div class="stars-float">
+          <span class="stars">★★★★★</span>
+          <span style="font-size:0.72rem; color:var(--muted);">5.0 Rating</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ======================== ABOUT ======================== -->
+<section class="about" id="about">
+  <div class="container">
+    <div class="about-inner">
+      <!-- Visual -->
+      <div class="about-visual reveal">
+        <div class="about-card-main">
+          <div class="big-stat">5.0★</div>
+          <div class="big-label">Google Customer Rating</div>
+          <div class="about-divider"></div>
+          <p>DADA Mobiles & Laptop has built a strong reputation in Mullukurichi by providing honest, affordable, and high-quality technology services to every customer who walks through our doors.</p>
+          <div class="highlight-strip">📍 Near Bus Stand, Mullukurichi, Rasipuram, Tamil Nadu – 636142</div>
+        </div>
+        <div class="about-pill pill-top">
+          <div class="pill-dot"></div>
+          Open Daily · Closes 10:30 PM
+        </div>
+        <div class="about-pill pill-bot">
+          🚗 Doorstep Service Available
+        </div>
+      </div>
+
+      <!-- Text -->
+      <div class="about-text reveal">
+        <div class="section-tag">About Us</div>
+        <h2 class="section-title">Why Customers Trust <span class="accent">DADA Mobiles</span> & Laptop</h2>
+        <p class="section-desc">We are a trusted technology service center serving customers in Mullukurichi and nearby areas. We specialize in mobile phone sales, laptop services, repairs, accessories, and doorstep support — delivering affordable, reliable, and high-quality solutions.</p>
+
+        <div class="about-points">
+          <div class="about-point">
+            <div class="about-point-icon">🛠️</div>
+            <div class="about-point-text">
+              <h4>Expert Repairs</h4>
+              <p>Skilled technicians handle all mobile and laptop repair needs with precision and care.</p>
+            </div>
+          </div>
+          <div class="about-point">
+            <div class="about-point-icon">💰</div>
+            <div class="about-point-text">
+              <h4>Affordable Pricing</h4>
+              <p>Fair, transparent pricing with no hidden costs — quality service within your budget.</p>
+            </div>
+          </div>
+          <div class="about-point">
+            <div class="about-point-icon">⚡</div>
+            <div class="about-point-text">
+              <h4>Fast Turnaround</h4>
+              <p>Most repairs completed quickly so you're never without your device for long.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ======================== SERVICES ======================== -->
+<section class="services" id="services">
+  <div class="container">
+    <div class="section-header center reveal">
+      <div class="section-tag">What We Do</div>
+      <h2 class="section-title">Our <span class="accent">Services</span></h2>
+      <p class="section-desc">From screen replacements to full laptop servicing, we provide a comprehensive range of technology solutions right in your neighbourhood.</p>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-icon">📱</div>
+        <h3>Mobile Sales</h3>
+        <p>Wide selection of new smartphones from top brands at competitive prices. Get the best deal in Mullukurichi.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🔧</div>
+        <h3>Mobile Repairs</h3>
+        <p>All brands, all models. We diagnose and fix hardware and software issues efficiently with quality parts.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">💻</div>
+        <h3>Laptop Service</h3>
+        <p>Complete laptop repair and maintenance — from performance tuning to hardware replacement and OS setup.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🚗</div>
+        <h3>Doorstep Support</h3>
+        <p>Can't visit us? We come to you. Doorstep mobile service available for your convenience.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🎧</div>
+        <h3>Mobile Accessories</h3>
+        <p>Chargers, covers, earphones, screen guards, cables, and more — genuine accessories for every device.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🖥️</div>
+        <h3>Screen Replacement</h3>
+        <p>Cracked or damaged display? We replace screens for all phone and laptop models with quality panels.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">💾</div>
+        <h3>Software Installation</h3>
+        <p>OS reinstallation, app setup, virus removal, and software troubleshooting for mobile and laptop.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">☁️</div>
+        <h3>Data Backup & Recovery</h3>
+        <p>Don't lose your precious data. We securely back up, transfer, and recover files from any device.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ======================== BRANDS ======================== -->
+<section class="brands" id="brands">
+  <div class="container">
+    <div class="section-header center reveal">
+      <div class="section-tag">Available Brands</div>
+      <h2 class="section-title">Phones from All Leading <span class="accent">Brands</span></h2>
+      <p class="section-desc">We stock and service devices from all major smartphone brands so you always have the right choice.</p>
+    </div>
+  </div>
+
+  <div class="brands-track">
+    <div class="brands-scroll">
+      <!-- Duplicated for infinite scroll -->
+      <div class="brand-card"><span class="b-emoji">📘</span><span class="b-name">Samsung</span></div>
+      <div class="brand-card"><span class="b-emoji">🍎</span><span class="b-name">Apple</span></div>
+      <div class="brand-card"><span class="b-emoji">💙</span><span class="b-name">Vivo</span></div>
+      <div class="brand-card"><span class="b-emoji">💚</span><span class="b-name">Oppo</span></div>
+      <div class="brand-card"><span class="b-emoji">🔶</span><span class="b-name">Xiaomi</span></div>
+      <div class="brand-card"><span class="b-emoji">⭐</span><span class="b-name">Realme</span></div>
+      <div class="brand-card"><span class="b-emoji">1️⃣</span><span class="b-name">OnePlus</span></div>
+      <!-- Duplicate set -->
+      <div class="brand-card"><span class="b-emoji">📘</span><span class="b-name">Samsung</span></div>
+      <div class="brand-card"><span class="b-emoji">🍎</span><span class="b-name">Apple</span></div>
+      <div class="brand-card"><span class="b-emoji">💙</span><span class="b-name">Vivo</span></div>
+      <div class="brand-card"><span class="b-emoji">💚</span><span class="b-name">Oppo</span></div>
+      <div class="brand-card"><span class="b-emoji">🔶</span><span class="b-name">Xiaomi</span></div>
+      <div class="brand-card"><span class="b-emoji">⭐</span><span class="b-name">Realme</span></div>
+      <div class="brand-card"><span class="b-emoji">1️⃣</span><span class="b-name">OnePlus</span></div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ======================== WHY CHOOSE ======================== -->
+<section class="why" id="why">
+  <div class="container">
+    <div class="section-header center reveal">
+      <div class="section-tag">Why Choose Us</div>
+      <h2 class="section-title">What Makes <span class="accent">DADA Mobiles</span> Different</h2>
+      <p class="section-desc">We're not just another tech shop. We're your neighbours, committed to giving you the best possible service every single time.</p>
+    </div>
+
+    <div class="why-grid">
+      <div class="why-card reveal">
+        <div class="why-check">✓</div>
+        <h4>Experienced Technicians</h4>
+        <p>Skilled professionals who know every model inside out, delivering accurate repairs every time.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-check">⚡</div>
+        <h4>Quick Service</h4>
+        <p>We value your time. Most issues are diagnosed and fixed on the same day without delay.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-check">💰</div>
+        <h4>Affordable Pricing</h4>
+        <p>Honest, transparent pricing with no surprise charges. Quality repairs within your budget.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-check">✅</div>
+        <h4>Genuine Products</h4>
+        <p>Only authentic parts and licensed accessories — because your device deserves the real thing.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-check">😊</div>
+        <h4>Friendly Support</h4>
+        <p>We speak your language and understand your needs. Warm, helpful service every step of the way.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-check">🚗</div>
+        <h4>Doorstep Service</h4>
+        <p>We bring our expertise to your home or office — convenient service without the travel hassle.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-check">🏪</div>
+        <h4>Trusted Local Store</h4>
+        <p>Years of serving Mullukurichi and surrounding areas with a reputation built on trust and results.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-check">⭐</div>
+        <h4>Customer Satisfaction</h4>
+        <p>Our 5-star rating isn't just a number — it reflects real people who left happy with real results.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ======================== REVIEW ======================== -->
+<section class="review" id="review">
+  <div class="container">
+    <div class="review-inner reveal">
+      <div class="review-quote-mark">"</div>
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">All mobile service available. Doorstep service available. New mobiles available. Must try.</p>
+      <div class="reviewer-info">
+        <div class="reviewer-avatar">L</div>
+        <div>
+          <div class="reviewer-name">Local Customer</div>
+          <div class="reviewer-loc">📍 Mullukurichi, Tamil Nadu</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ======================== CONTACT ======================== -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-tag">Get In Touch</div>
+      <h2 class="section-title">Visit or <span class="accent">Contact Us</span></h2>
+      <p class="section-desc">We're open every day and always happy to help. Come visit us or reach out through your preferred channel.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <div class="contact-block">
+          <div class="contact-block-icon">📍</div>
+          <div class="contact-block-text">
+            <h4>Our Location</h4>
+            <p>Near Bus Stand, Near Ration Shop,<br/>Mullukurichi, Rasipuram,<br/>Tamil Nadu – 636142</p>
+          </div>
+        </div>
+
+        <div class="contact-block">
+          <div class="contact-block-icon">📞</div>
+          <div class="contact-block-text">
+            <h4>Phone Numbers</h4>
+            <p>
+              <a href="tel:+918754735257">+91 87547 35257</a><br/>
+              <a href="tel:+918072948187">+91 80729 48187</a>
+            </p>
+          </div>
+        </div>
+
+        <div class="contact-block">
+          <div class="contact-block-icon">🕐</div>
+          <div class="contact-block-text">
+            <h4>Business Hours</h4>
+            <p>Open Daily<br/>Closes at 10:30 PM</p>
+          </div>
+        </div>
+
+        <div class="contact-btns">
+          <a href="tel:+918754735257" class="btn btn-primary">📞 Call Now</a>
+          <a href="https://wa.me/918754735257" target="_blank" class="btn btn-wa">💬 WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="map-placeholder reveal">
+        <div class="map-icon">🗺️</div>
+        <p>Near Bus Stand, Mullukurichi, Rasipuram, Tamil Nadu</p>
+        <a href="https://maps.google.com/?q=Mullukurichi+Rasipuram+Tamil+Nadu" target="_blank" class="btn btn-outline" style="margin-top:10px;">Open in Google Maps</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ======================== FAQ ======================== -->
+<section class="faq" id="faq">
+  <div class="container">
+    <div class="section-header center reveal">
+      <div class="section-tag">FAQ</div>
+      <h2 class="section-title">Frequently Asked <span class="accent">Questions</span></h2>
+      <p class="section-desc">Got questions? We've got answers. Here's what customers ask us most often.</p>
+    </div>
+
+    <div class="faq-list">
+      <div class="faq-item reveal">
+        <div class="faq-q">
+          Do you repair all mobile phone brands?
+          <div class="faq-arrow">▼</div>
+        </div>
+        <div class="faq-a">Yes! We repair all major mobile phone brands including Samsung, Apple, Vivo, Oppo, Xiaomi, Realme, OnePlus, and many more. Our technicians are experienced with a wide range of models and can handle both hardware and software issues.</div>
+      </div>
+
+      <div class="faq-item reveal">
+        <div class="faq-q">
+          Do you provide doorstep service?
+          <div class="faq-arrow">▼</div>
+        </div>
+        <div class="faq-a">Yes, we offer convenient doorstep mobile service. If you're unable to visit our store, simply call us and we'll arrange for a technician to come to your location in Mullukurichi and nearby areas at a suitable time.</div>
+      </div>
+
+      <div class="faq-item reveal">
+        <div class="faq-q">
+          Do you repair laptops too?
+          <div class="faq-arrow">▼</div>
+        </div>
+        <div class="faq-a">Absolutely. We provide comprehensive laptop repair and servicing including hardware fixes, screen replacement, OS installation, virus removal, performance optimization, and battery replacement for all major laptop brands.</div>
+      </div>
+
+      <div class="faq-item reveal">
+        <div class="faq-q">
+          What mobile accessories do you stock?
+          <div class="faq-arrow">▼</div>
+        </div>
+        <div class="faq-a">We stock a wide range of genuine accessories including chargers, USB cables, earphones, Bluetooth headsets, screen protectors, phone covers and cases, power banks, and more. We carry accessories compatible with all popular brands and models.</div>
+      </div>
+
+      <div class="faq-item reveal">
+        <div class="faq-q">
+          How long does a typical repair take?
+          <div class="faq-arrow">▼</div>
+        </div>
+        <div class="faq-a">Most common repairs like screen replacements, battery changes, and software issues are completed on the same day — often within a few hours. More complex repairs may require additional time. We'll always give you an honest time estimate upfront before beginning any work.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ======================== FOOTER ======================== -->
+<footer class="footer" id="footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <div class="nav-logo" style="margin-bottom:16px">
+        <div class="nav-logo-icon">📱</div>
+        <div>
+          <div class="nav-logo-text">DADA <span>Mobiles</span></div>
+          <div class="nav-logo-sub">Sales · Service · Repairs · Accessories</div>
+        </div>
+      </div>
+      <p>Your trusted local technology store in Mullukurichi. We've been serving customers with honest pricing, expert repairs, and warm friendly service.</p>
+      <div class="social-icons">
+        <a href="https://wa.me/918754735257" target="_blank" class="social-icon" title="WhatsApp">💬</a>
+        <a href="tel:+918754735257" class="social-icon" title="Call">📞</a>
+        <a href="https://maps.google.com/?q=Mullukurichi+Rasipuram+Tamil+Nadu" target="_blank" class="social-icon" title="Location">📍</a>
+        <a href="https://facebook.com" target="_blank" class="social-icon" title="Facebook">📘</a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h5>Quick Links</h5>
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#brands">Brands</a></li>
+        <li><a href="#why">Why Us</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h5>Our Services</h5>
+      <ul>
+        <li><a href="#services">Mobile Sales</a></li>
+        <li><a href="#services">Mobile Repairs</a></li>
+        <li><a href="#services">Laptop Service</a></li>
+        <li><a href="#services">Doorstep Service</a></li>
+        <li><a href="#services">Screen Replacement</a></li>
+        <li><a href="#services">Data Backup</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h5>Contact Info</h5>
+      <div class="footer-contact-item">
+        <span class="fci-icon">📍</span>
+        <span>Near Bus Stand, Near Ration Shop, Mullukurichi, Rasipuram, TN – 636142</span>
+      </div>
+      <div class="footer-contact-item">
+        <span class="fci-icon">📞</span>
+        <span><a href="tel:+918754735257" style="color:var(--muted); transition:color 0.2s;">+91 87547 35257</a><br/><a href="tel:+918072948187" style="color:var(--muted); transition:color 0.2s;">+91 80729 48187</a></span>
+      </div>
+      <div class="footer-contact-item">
+        <span class="fci-icon">🕐</span>
+        <span>Open Daily · Closes 10:30 PM</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 DADA Mobiles & Laptop. All Rights Reserved.</p>
+    <p class="designer">Website Designed by <span>Subeek</span></p>
+  </div>
+</footer>
+
+
+<!-- ======================== FLOATING BUTTONS ======================== -->
+<div class="floating-wa">
+  <div style="position:relative; display:flex; align-items:center;">
+    <a href="tel:+918754735257" class="float-btn float-call" title="Call Now">📞</a>
+  </div>
+  <div style="position:relative; display:flex; align-items:center;">
+    <a href="https://wa.me/918754735257" target="_blank" class="float-btn float-whatsapp" title="WhatsApp">💬</a>
+  </div>
+</div>
+
+
+<!-- ======================== JAVASCRIPT ======================== -->
+<script>
+  // Navbar scroll effect
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 40);
+  });
+
+  // Hamburger menu
+  const hamburger = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobileMenu');
+
+  hamburger.addEventListener('click', () => {
+    hamburger.classList.toggle('open');
+    mobileMenu.classList.toggle('open');
+  });
+
+  function closeMobile() {
+    hamburger.classList.remove('open');
+    mobileMenu.classList.remove('open');
+  }
+
+  // Close menu on outside click
+  document.addEventListener('click', (e) => {
+    if (!hamburger.contains(e.target) && !mobileMenu.contains(e.target)) {
+      closeMobile();
+    }
+  });
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-q').forEach(q => {
+    q.addEventListener('click', () => {
+      const item = q.parentElement;
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+      if (!isOpen) item.classList.add('open');
+    });
+  });
+
+  // Scroll reveal
+  const revealEls = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+      if (entry.isIntersecting) {
+        entry.target.style.transitionDelay = (i % 4) * 0.08 + 's';
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+
+  revealEls.forEach(el => observer.observe(el));
+
+  // Smooth scroll for anchor links
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      const target = document.querySelector(a.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+</script>
+</body>
+</html>
